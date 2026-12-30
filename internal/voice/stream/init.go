@@ -10,7 +10,8 @@ import (
 )
 
 // transcription is instant at >1GHz
-var doFreqStuff bool = true
+// Still seems good at 533+400 though
+var doFreqStuff bool = false
 
 // set to 1267200 and 800000 for maximum Juice
 // No - Emily
